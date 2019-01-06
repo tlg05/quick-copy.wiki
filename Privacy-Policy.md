@@ -1,5 +1,5 @@
 1. **QuickCopy doesn't send any data via internet to anywhere. So all data that collected by the app will remain  in users' local environment.** There's no remote server for this app.
 2. QuickCopy collects 2 kinds of data:
-  * Shortcut defined by the user: including the text to be copied, the hot key combination and some description of the text. This part of data is only used by users to copy and paste in the context.
-  * The text in the clipboard of the system. The app will save at most 30 latest text from clipboard in users' local database. It will only be used for users to see what text are copied.
+      * Shortcut defined by the user: including the text to be copied, the hot key combination and some description of the text. This part of data is only used by users to copy and paste in the context.
+      * The text in the clipboard of the system. The app will save at most 30 latest text from clipboard in users' local database. It will only be used for users to see what text are copied.
 3. The app supports users to mask those text to be copied for privacy protection. But since the main feature of this app is to accelerate copy/paste operations, there're no password to lock/unlock those text. So users are responsible for protecting the important text/notes (if any) stored in the app from being leaked.
