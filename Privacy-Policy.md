@@ -1,5 +1,3 @@
-# Privacy Policy
-
 Effective date: January 06, 2019
 
 This page informs you of QuickCopy regarding the collection, use, and disclosure of personal data when you use the app and the choices you have associated with that data.
